@@ -134,12 +134,12 @@ subprojects { Project face ->
 
     android {
         namespace facePackage(face.name)
-        compileSdk 36
+        compileSdk 37
 
         defaultConfig {
             applicationId facePackage(face.name)
             minSdk 33
-            targetSdk 36
+            targetSdk 37
             manifestPlaceholders = [faceLabel: "Screenshots: ${face.name}"]
         }
         sourceSets {
