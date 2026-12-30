@@ -68,12 +68,12 @@ ${cases.collect { String name, Map c -> """
 
 android {
     namespace 'com.xlythe.watchface.screenshots.provider'
-    compileSdk 36
+    compileSdk 37
 
     defaultConfig {
         applicationId 'com.xlythe.watchface.screenshots.provider'
         minSdk 33
-        targetSdk 36
+        targetSdk 37
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
